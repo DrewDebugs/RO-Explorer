@@ -274,3 +274,10 @@ make sure the website is fully ready besides the video because the website has w
 I did the project solo
 ```
 *AI: marked the attribution as an individual project.*
+
+**42.**
+```text
+https://youtu.be/i-FC-YV2ecM 
+link to the youtube video add it and pull its transcripts and add them then update prompts and that is the end of the project
+```
+*AI: embedded the video and linked it in §8. YouTube was blocked by the session's network policy, so the AI proposed a personal environment allowing only www.youtube.com, which the student approved. The video had no automatic captions yet (uploaded about 35 minutes earlier), so the transcript was added once YouTube had generated it.*
