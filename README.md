@@ -74,13 +74,10 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000/. The page loads Pyodide, Plotly and KaTeX from cdn.jsdelivr.net, so it needs an internet connection.
 
-## Still to do (by the student)
+## Project completion
 
-- §8 Presentation: put the YouTube video ID in `data-youtube-id` in `index.html` and the verbatim
-  auto-transcript in `docs/transcript.md`.
-
-Everything else is done: plan, second-model critique and accept/reject decisions, a second AI model's
-implementation and comparison, prompts, and all 48 sources checked.
+Complete. The presentation video (https://youtu.be/i-FC-YV2ecM) is embedded in §8 with its verbatim
+YouTube transcript (`docs/transcript.md`; the unedited paste is `docs/transcript-youtube-raw.txt`).
 
 ## License
 

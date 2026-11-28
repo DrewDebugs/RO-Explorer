@@ -1,0 +1,178 @@
+0:000 secondsHello. Today I'm going to be talking about my AI project. And the purpose of this project was to explore the
+0:088 secondscapabilities of AI. So what I had AI do was I gave it a prompt based on a separation process. And then I had it
+0:1616 secondsbuild a website, which is the website you're looking at right here, based on the prompt. And I did this with Claude
+0:2525 secondsOpus 5.5. I also later will talk more about like the whole AI process and how
+0:3333 secondsI used Muse AI to compare to the Claude Opus 5.5 and they critique each other
+0:4141 secondsand I also had to implement the plan itself.
+0:4444 secondsSo the project that I had claude build was um reverse osmosis and turning the water in the ocean into drinking water.
+0:5656 secondsAnd it's about how seawater reverse osmosis pressure turns salt water into drinking water and how why you can never
+1:051 minute, 5 secondsrecover all of it and also the water cost. Um Claude wrote this using Python and yeah let's get into it.
+1:151 minute, 15 secondsSo the overview like I said this is an AI project um
+1:221 minute, 22 secondsand it was made to do a separation process course inside of it and it also is for me to better understand the
+1:311 minute, 31 secondscapabilities of AI and be able to explain what my AI did. So,
+1:381 minute, 38 secondslike I said, what Claude did was it used Claude code to
+1:441 minute, 44 secondsbuild a um to build the website and then push that
+1:521 minute, 52 secondsin a cloud session linked to GitHub repository and then Muse was then used to critique
+1:591 minute, 59 secondsthe plan and audit the decision log and also write its own independent version.
+2:062 minutes, 6 secondsAnd the GitHub actions runs tests on every change and publishes the website to GitHub pages.
+2:192 minutes, 19 secondsUm, so things that I did were I would like
+2:302 minutes, 30 secondsselect like if I want to use the Vanhoff equation or
+2:392 minutes, 39 secondslike I would also I prompted it so I gave it what I wanted it to do and provided the course assignment to it. I
+2:482 minutes, 48 secondsum had to go through and verify sources and
+2:562 minutes, 56 secondsyeah that was my whole job was basically to just control and prompt the AI and like I said I'll talk about it later a little bit more about like the
+3:043 minutes, 4 secondscomparison between the AI models and like what I did
+3:113 minutes, 11 secondsso why reverse osmosis matters reverse osmosis is very important because 95
+3:193 minutes, 19 secondsmillion meters cubed of fresh water per day comes from desalination and 70% of desalinated water comes from reverse osmosis.
+3:293 minutes, 29 secondsAnd there's about 16,000 operational desalination plants.
+3:353 minutes, 35 secondsUm here are some examples of plants and the these are the largest RO plants.
+3:453 minutes, 45 secondsSo we got Tawi and then we have Sorak 2. Sorak and Carbad
+3:533 minutes, 53 secondsand these produce a lot of fresh water a day as you can see.
+3:593 minutes, 59 secondsSo these are some example industries and you can see that some of them use seaw
+4:074 minutes, 7 secondswater some use potable reuse and that's like waste water treatment and then some of them use like ultra pure water and
+4:164 minutes, 16 secondsthat's more like companies cleaning the water for their own like use. So like a semiconductor.
+4:274 minutes, 27 seconds[snorts]
+4:284 minutes, 28 secondsThe [clears throat] membranes are almost all a thin film composite polyamide film that's rolled into a spiral wound element.
+4:384 minutes, 38 secondsAnd they're pretty industry standard from major suppliers like film tech which is
+4:474 minutes, 47 secondsDupoint and tore
+4:554 minutes, 55 secondswhere reverse osmosis is used is mainly like I said seawater desalination and then there's brackish water which is
+5:025 minutes, 2 secondsground water. There's potable reuse, so waste water, and then ultra pure water, which is things like semiconductor and power plants and pharmaceuticals.
+5:135 minutes, 13 secondsSo yeah, let's get into the theory. The theory behind this is that salt water
+5:205 minutes, 20 secondshas a lower chemical potential than the water of than pure water. So separated
+5:275 minutes, 27 secondsby membrane, the water is going to want to flow to the salt side until the salt
+5:345 minutes, 34 secondsside is at a higher pressure. And so this is the osmotic pressure.
+5:425 minutes, 42 secondsAnd the reverse osmosis is the other way around. So you're using
+5:495 minutes, 49 secondsforce or pressure to push the fresh water through the membrane.
+5:565 minutes, 56 secondsUm and uh that's the Vanhoff equation I was talking about.
+6:046 minutes, 4 secondsSo we have the reverse osmosis uh pressure and
+6:126 minutes, 12 secondsthat has to be the pressure has to be greater than the osmotic pressure.
+6:206 minutes, 20 secondsSo the water actually pushes out.
+6:246 minutes, 24 secondsSo in this case we have this equation for the osmotic pressure and it equals I
+6:316 minutes, 31 secondsover concentration over marity time R * temperature and I would be two ions per NAC and
+6:426 minutes, 42 secondsthat's because Na and Cl and then of course we have the concentration and the marity
+6:496 minutes, 49 secondsand we also can talk about the Pitsler model
+6:556 minutes, 55 secondsand that's this equation right here and the this has the marity
+7:037 minutes, 3 secondsand different constants and this one's more for like the Vanhoff is very textbook
+7:117 minutes, 11 secondsum for the the Van Hoff is very textbook and
+7:177 minutes, 17 secondsthe Pitler is very like it's more in tune with um actual
+7:287 minutes, 28 secondsactual reality. So what I'm going to do is later when I'm showing you the model, there's a switch that I had AI implement
+7:367 minutes, 36 secondsand that's actually I picked it to use the Van Hoff with a switch for the Pitsler model.
+7:447 minutes, 44 secondsSo yeah, I'll talk more about that later. And then now we're going to talk about membranes. um the membrane. So the solution diffusion.
+7:557 minutes, 55 secondsSo this is about how fast the um water and gets through and this shows like
+8:058 minutes, 5 secondsthings like um the CP which is the flow the flux of the salt over the flux of the water. And
+8:158 minutes, 15 secondswe also know that um water moves with the pressure and the salt moves with the concentration.
+8:228 minutes, 22 secondsAnd that's mainly what the solution diffusion is about is just how fast the water moves through the salt.
+8:328 minutes, 32 secondsAnd of course a higher pressure gives pure water.
+8:378 minutes, 37 secondsSo yep. And then for the concentration polarization.
+8:478 minutes, 47 secondsSo this is the same like boundary layer type problem from heat and mass. But this is has to do with like the more
+8:558 minutes, 55 secondssalt. So the more water that leaves through the membrane, the more salt that's left behind and the salt piles up
+9:029 minutes, 2 secondsin a thin boundary layer and the concentration of the membrane surface is higher than the bulk.
+9:129 minutes, 12 secondsAnd the reason this is going to prevent um this is going to cause like
+9:209 minutes, 20 secondsless water to flow and almost to the certain point where you're not going to have as much water flux at all.
+9:299 minutes, 29 secondsSo this has to do with the perance and
+9:349 minutes, 34 secondsthe salt building up and causing less uh water flux.
+9:449 minutes, 44 secondsSo now going to the one pressure vessel.
+9:469 minutes, 46 secondsThis is about how a 8 in pressure vessel holds several elements. It will use like seven uh
+9:559 minutes, 55 secondselements and then this is about how it'll change throughout the length. And
+10:0310 minutes, 3 secondsthis is like the brine is going to get saltier. And then
+10:1010 minutes, 10 secondsof course the osmotic pressure is going to or the osmotic flux, no the osmotic
+10:1710 minutes, 17 secondsum pole is going to increase and then the pressure is going to drop and this kind
+10:2510 minutes, 25 secondsof goes into the pinch. So this is kind of like at a certain point
+10:3310 minutes, 33 secondsthere is like a limited um recovery and this is because you just can't add any
+10:3910 minutes, 39 secondsmore membrane to even recover more because at a certain point
+10:4710 minutes, 47 secondsthe brine is going to have so much osmotic pole that the water flux would just stop.
+10:5410 minutes, 54 secondsAnd that's what this is about is and then the consequences of that model. So the
+11:0411 minutes, 4 secondsRmax and that's the maximum recovery is kind of like this is the reverse osmosis
+11:1311 minutes, 13 secondsversion of a pinch in the McCabe theal analysis. there's an operating line that touches the equilibrium curve and that
+11:2111 minutes, 21 secondsneeds infinitely more stages. So, kind of like that, you can't just you can't add enough membrane to actually keep
+11:3111 minutes, 31 secondsgoing. So, with a leaky membrane though, the flux never quite stops because the
+11:3811 minutes, 38 secondsbrine like lets some salt through and it'll be slightly less concentrated than
+11:4411 minutes, 44 secondsthe ideal. So it could go past the R max which is for an ideal membrane
+11:5211 minutes, 52 secondsit wouldn't be able to and then of course at the vessel level rejection
+11:5811 minutes, 58 secondsis not always improved by more pressure and I'll definitely show more about the
+12:0512 minutes, 5 secondspinch when we get to the model. So for energy we have um
+12:1212 minutes, 12 secondswe have a version with an energy recovery device and then a version with I mean a version without an energy
+12:2012 minutes, 20 secondsrecovery device and a version with an energy recovery device. And the energy recovery device is important because
+12:2612 minutes, 26 secondsyou're using a lot of energy just to um use the high pressure pumps needed to
+12:3512 minutes, 35 secondsuh push through the membrane. So with the energy recovery, you're saving a lot of energy
+12:4312 minutes, 43 secondsand I have a chart of that that I'll show you in the model. But also this goes into the thermodynamic minimum. And
+12:5212 minutes, 52 secondsthe thermodynamic minimum is is about the amount of energy used and if everything was perfectly reversible.
+13:0513 minutes, 5 secondsSo um we have the thermodynamic minimum min
+13:1213 minutes, 12 secondsminimum and we also have with an erd and without an erd.
+13:2313 minutes, 23 secondsSo this model lays out um salt is naaccl only real sea water has many more ions that would have to be dealt with. um AB
+13:3213 minutes, 32 secondsand K are constant along the vessel and the membrane compaction under pressure is ignored and these are things that we would have to deal with in real life
+13:4013 minutes, 40 secondsscenarios. The vessel is a 1D channel and obviously that's not going to be true in a real world scenario. Fing and
+13:4813 minutes, 48 secondsscaling are not modeled. Um so they they're they have to design them to deal
+13:5513 minutes, 55 secondswith particles and organics and bofilms stuff like that. And the Vanhoff and
+14:0214 minutes, 2 secondsPitzler models estimate marity from grams per liter and ignore temperature dependence of the pitsler parameters.
+14:1214 minutes, 12 secondsAll right, we're now here to the interactive model of a one pressure vessel.
+14:1914 minutes, 19 secondsSo if you notice right away, this is just uh the seawater preset. You can see
+14:2614 minutes, 26 secondsthat the water flux and local rejection are both dropping. So as you get more
+14:3414 minutes, 34 secondsand more along the vessel, you have more rejection and you have less uh water flux. And like I said, this is due to
+14:4314 minutes, 43 secondsthe salt buildup in the brine. And yeah, that that's showing you right here
+14:5014 minutes, 50 secondswith how the concentration of the salt is increasing in all the different areas like the
+14:5814 minutes, 58 secondsmembrane surface and the bulk and also the local permit. So the salt water flow
+15:0415 minutes, 4 secondsover the uh water flow um the pressure versus osmotic pressure.
+15:1315 minutes, 13 secondsSo, as you can see, the feed pressure is way up here, and it's pretty constant,
+15:2115 minutes, 21 secondsand then the osmotic pressure in both places begins to build up and
+15:3015 minutes, 30 secondsalmost make it to the feed pressure. And then the concentration polarization is of course going to decrease because
+15:3915 minutes, 39 secondsum the concentration of the membrane
+15:4615 minutes, 46 secondsdivided by the concentration of the brine is going to decrease along the vessel.
+15:5415 minutes, 54 secondsSo, here's the specific energy I was talking about with um this is a pump and no energy recovery
+16:0216 minutes, 2 secondsdevice. And as you can see, that's a significant amount more energy use than with an energy recovery device. And then
+16:1116 minutes, 11 secondswe have some other examples here like minimum ideal rejection and minimum actual separation and stage single stage
+16:2016 minutes, 20 secondsbound and we have one of the recovery versus feed.
+16:2916 minutes, 29 secondsSo that's just for seawater. Now if I go to the pinch demo and notice you get all the warnings because it's above the 90%
+16:3716 minutes, 37 secondsof the thermodynamic limit and um
+16:4616 minutes, 46 secondsthe local flux falls below 1% of the inlet valve.
+16:5216 minutes, 52 secondsSo right here we have a pinch and we notice that the pinch comes from the rejections at 100% and
+17:0017 minutesum the water flux slowly goes to zero
+17:0917 minutes, 9 secondsand that's the pinch is the infinite amount of membrane you would need to keep it going and like I said the
+17:1717 minutes, 17 secondsmembrane and the bulk are slowly becoming becoming like one with each other in the concentration chart.
+17:2917 minutes, 29 secondsAnd then right here we have the pressures. They're meeting together and they're all going to be like the same at
+17:3817 minutes, 38 secondsthe pinch and then the concentration is flattened out.
+17:4817 minutes, 48 secondsSo for the economics we just have an example of you can put in input whatever you want and it'll show the cost. So
+17:5717 minutes, 57 secondshere we have the electricity you can move that around to show the different dollars per kilowatt an hour and then
+18:0618 minutes, 6 secondsyou can also do things like the membrane element and the plant capacity and also the availability.
+18:1518 minutes, 15 secondsSo, as you move those things around, the cost is going to change and the power is going to change. And those are all going to show you the capex. And it also has
+18:2418 minutes, 24 secondsthings like interest rate, plant life, um, membrane life, fixed,
+18:3118 minutes, 31 secondsO, and M, my bad. And then
+18:3818 minutes, 38 secondsyeah so you can basically design the cost for plant based on like size and
+18:4618 minutes, 46 secondsavailability and the price of electricity.
+18:5418 minutes, 54 secondsSo validation um this was like implemented an
+19:0319 minutes, 3 secondsindependent implementation was written with sci and like I said I these are all the values
+19:1119 minutes, 11 secondsthat I verified here's the AI log so the plan I started
+19:1819 minutes, 18 secondsoff using um claude on desktop and then I switched to web because I didn't have GitHub installed and I wanted to have it
+19:2719 minutes, 27 secondsimplement the plan using GitHub. So I I had actually never done anything like this before. I hadn't done a AI project
+19:3619 minutes, 36 secondsor had AI code anything. I didn't even have a GitHub GitHub. So I had to set all that up. And then also the critique
+19:4419 minutes, 44 secondsby the second AI model that was done with Muse.
+19:5019 minutes, 50 secondsAnd so I asked Claude to review the course lectures to find out what um the
+19:5919 minutes, 59 secondsinstructor wanted for this project. And then I chose uh reverse osmosis based off his list.
+20:0920 minutes, 9 secondsAnd I made a plan and the the plan was to use Van Hoff with a pencellor option which I did not show you.
+20:2320 minutes, 23 secondsRight here is the switch and it can switch to the it can switch to the pitler option
+20:3320 minutes, 33 secondsand I also from there I had approved the plan before any code was written and then I
+20:4220 minutes, 42 secondshad clawed code filled it milestone by milestone and it had the pass test and check the
+20:5020 minutes, 50 secondsresults on the browser. I Ed to design like more ocean theme and animations and also I had to add indust industry examples.
+21:0021 minutesUh I checked all 48 sources against the data sheet and then I had muse critique it. So
+21:0921 minutes, 9 secondsthere were c some differences. Uh the plan was implemented by twice by two different AIs. So it was CL claude opus
+21:1721 minutes, 17 seconds5.5 in cloud code and then that built the whole site and then Muse independently wrote another model and
+21:2621 minutes, 26 secondstested like made a decision log from and the two agreed to better the one
+21:3421 minutes, 34 secondspart with the Vanhoff osmotic pressure but the
+21:4221 minutes, 42 secondsum they slightly differ in ways And the comparison also caught mistakes on both sides. So the Muse model ignored
+21:5021 minutes, 50 secondstemperature and the recovery rose in cold water and that's the opposite of a real membrane. And the Muse caught
+21:5821 minutes, 58 secondserrors and claus documentation like the mality error and the three decision entries whose wording did not match the test actual check.
+22:1122 minutes, 11 secondsUh the test caught um this is what was caught in the plan
+22:1822 minutes, 18 secondsand the plan expected to observe rejection to rise steadily with pressure feed with feed pressure. The model
+22:2722 minutes, 27 secondsshowed a maximum at high pressure near 75 bar and the explanation was kept as a
+22:3322 minutes, 33 secondsteaching point and then the plan's root finder tolerance was too loose
+22:4122 minutes, 41 secondsand it was then tightened and a test was recovered.
+22:4722 minutes, 47 secondsa test of recovery with limit of 1,00 times the membrane area failed because the pinch happened within millimeters.
+22:5622 minutes, 56 secondsSo, the grid could not resolve.
+23:0123 minutes, 1 secondUm, here's where I'm going to put this presentation once I finish the video and the transcript of the YouTube video. And
+23:0823 minutes, 8 secondsfinally, we have the references and credits.
+23:1323 minutes, 13 secondsSo here's all the websites and books and stuff that were used. And the softwares
+23:1923 minutes, 19 secondsthat were used were Pyode and NumPy, Plotly,
+23:2623 minutes, 26 secondsuh, CEX and then Sci and Pi test.
+23:3523 minutes, 35 secondsYeah.
+23:3723 minutes, 37 secondsSo this is my AI project and I really I learned a lot about AI and using it to code because I like I said I'd never
+23:4523 minutes, 45 secondsdone that before. It was a really good experience for me to dive into and really see the capabilities of AI and where it has flaws.
+23:5423 minutes, 54 secondsAnd yeah, thank you for watching.

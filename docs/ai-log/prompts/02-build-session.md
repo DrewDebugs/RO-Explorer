@@ -280,4 +280,21 @@ I did the project solo
 https://youtu.be/i-FC-YV2ecM 
 link to the youtube video add it and pull its transcripts and add them then update prompts and that is the end of the project
 ```
-*AI: embedded the video and linked it in §8. YouTube was blocked by the session's network policy, so the AI proposed a personal environment allowing only www.youtube.com, which the student approved. The video had no automatic captions yet (uploaded about 35 minutes earlier), so the transcript was added once YouTube had generated it.*
+*AI: embedded the video and linked it in §8. YouTube was blocked by the session's network policy, so the AI proposed a personal environment allowing only www.youtube.com, which the student approved. The video had no automatic captions yet (uploaded about 35 minutes earlier), and a second attempt was refused by YouTube (“RequestBlocked”); the AI scheduled a retry.*
+
+**43.**
+```text
+try again in 30 minutes
+```
+*AI: moved the scheduled retry to 30 minutes later. When it ran, YouTube still refused requests from the cloud server, so the AI asked the student to copy the transcript from YouTube instead.*
+
+**44.**
+```text
+Try again the transcipts are for sure up
+```
+*AI: tried once more; YouTube refused again (“RequestBlocked”). The block applies to automated requests from data-centre servers, whatever the video, so the AI asked the student to copy the transcript from YouTube rather than work around it.*
+
+**45.** *[The student pasted YouTube's auto-generated transcript, copied from “Show transcript”: 178 caption lines with timestamps.]*
+
+*AI: saved the paste unchanged (`docs/transcript-youtube-raw.txt`), put the transcript on the site with each caption line verbatim and its timestamp (removing only the spoken-out duplicate of each timestamp that YouTube adds for screen readers), updated these prompts, and redeployed. End of the project.*
+
